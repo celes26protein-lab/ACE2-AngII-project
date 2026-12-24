@@ -72,7 +72,11 @@ The analysis scripts read the `.xvg` files in `analysis/xvg/`, so they run
 without repeating the simulation. To repeat the MD itself, see
 [`gromacs/README.md`](gromacs/README.md).
 
-
+## Repos
+1. [structures](../structures/) — receptor/ligand structures
+2. [smina-docking](../smina-docking/) — docking runs and results
+3. [gromacs](../gromacs/) — MD simulation
+4. [analysis](../analysis/) — trajectory analysis
 
 ## Citation
 
