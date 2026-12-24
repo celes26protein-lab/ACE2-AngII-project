@@ -1,0 +1,13 @@
+receptor = ace2.pdbqt
+ligand = AngII.pdbqt
+
+center_x = 53.141
+center_y = 68.638
+center_z = 31.204
+
+size_x = 30
+size_y = 30
+size_z = 30
+
+exhaustiveness = 32
+num_modes = 20

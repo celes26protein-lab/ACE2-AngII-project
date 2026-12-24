@@ -1,0 +1,40 @@
+NOTE: This log was pasted during preparation and labeled "AngI", but its
+best-affinity value (-7.4 kcal/mol) matches the AngII value reported in the
+summary table, not the AngI value (-8.5 kcal/mol). Please confirm which
+ligand this run corresponds to before finalizing, and rename this file
+accordingly (e.g. docking_log_AngII.txt or docking_log_AngI.txt).
+
+  _______  _______ _________ _        _______
+ (  ____ \(       )\__   __/( (    /|(  ___  )
+ | (    \/| () () |   ) (   |  \  ( || (   ) |
+ | (_____ | || || |   | |   |   \ | || (___) |
+ (_____  )| |(_)| |   | |   | (\ \) ||  ___  |
+       ) || |   | |   | |   | | \   || (   ) |
+ /\____) || )   ( |___) (___| )  \  || )   ( |
+ \_______)|/     \|\_______/|/    )_)|/     \|
+
+
+smina is based off AutoDock Vina. Please cite appropriately.
+
+Weights      Terms
+-0.035579    gauss(o=0,_w=0.5,_c=8)
+-0.005156    gauss(o=3,_w=2,_c=8)
+0.840245     repulsion(o=0,_c=8)
+-0.035069    hydrophobic(g=0.5,_b=1.5,_c=8)
+-0.587439    non_dir_h_bond(g=-0.7,_b=0,_c=8)
+1.923        num_tors_div
+
+Using random seed: 778935150
+
+mode |   affinity | dist from best mode
+     | (kcal/mol) | rmsd l.b.| rmsd u.b.
+-----+------------+----------+----------
+1       -7.4       0.000      0.000
+2       -7.3       3.591      9.100
+3       -7.3       2.694      8.334
+4       -7.2       3.072      8.702
+5       -7.2       3.167      7.150
+6       -7.1       3.298      8.824
+7       -7.1       3.666      10.451
+8       -7.1       2.494      7.330
+9       -7.1       2.840      9.098
